@@ -4,6 +4,8 @@
 
 [基准截图](before.png)包含三条待办，底部选中 `All`。
 
+要在同一位置交互对照，克隆或下载仓库后用浏览器打开 [index.html](index.html)。先选场景和右侧图层，再左右拖动分界线，或用键盘方向键微调。页面直接读取本目录中的 PNG，可离线使用。
+
 | 模拟变化 | 变化后的截图 | 原有像素差异图 | 局部 Gaussian SSIM 图 |
 | --- | --- | --- | --- |
 | `All` 边框颜色的不透明度从 0.20 改为 0.30 | [![边框变深的截图](border.png)](border.png) | [![边框变化的像素差异图](border-pixel-diff.png)](border-pixel-diff.png) | [![边框变化的 SSIM 图](border-ssim.png)](border-ssim.png) |
